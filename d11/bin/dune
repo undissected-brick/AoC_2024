@@ -1,0 +1,6 @@
+(executable
+ (public_name d11)
+ (name main)
+ (libraries d11 base stdio)
+ (preprocess
+  (pps ppx_jane)))

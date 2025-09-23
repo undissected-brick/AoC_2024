@@ -1,0 +1,5 @@
+(library
+ (name d11)
+ (libraries base stdio)
+ (preprocess
+  (pps ppx_jane)))
